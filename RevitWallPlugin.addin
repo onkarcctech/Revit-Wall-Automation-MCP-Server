@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+
+    <Name>RevitWallPlugin</Name>
+
+    <Assembly>
+C:\Users\onkar\source\repos\RevitWallPlugin\RevitWallPlugin\bin\Debug\RevitWallPlugin.dll
+    </Assembly>
+
+    <AddInId>
+8D83C886-B739-4ACD-A9DB-1BC78F315B2A
+    </AddInId>
+
+    <FullClassName>
+RevitWallPlugin.App
+    </FullClassName>
+
+    <VendorId>ADSK</VendorId>
+
+    <VendorDescription>
+Wall Creator
+    </VendorDescription>
+
+  </AddIn>
+</RevitAddIns>
